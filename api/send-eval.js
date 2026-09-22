@@ -43,7 +43,7 @@ export default async function handler(req, res) {
       <div style="font-size:14px;color:#4A4A4A">${fDate}</div>
       <div style="font-size:14px;color:#4A4A4A">Speaker(s): ${session.speakers || 'TBA'} &middot; ${session.cme_hours || 1.25} CME hours</div>
     </div>
-    <p style="font-size:14px;color:#4A4A4A;line-height:1.7;margin-bottom:20px">Please log in to the Member Dashboard to complete your session evaluation and <strong>claim your CME credit</strong>. Evaluations are available for <strong>7 days</strong> after the session.</p>
+    <p style="font-size:14px;color:#4A4A4A;line-height:1.7;margin-bottom:20px">Please log in to the Member Dashboard to complete your session evaluation and <strong>claim your CME credit</strong>. Evaluations are available for <strong>30 days</strong> after the session.</p>
     <div style="text-align:center;margin-bottom:24px">
       <a href="${siteUrl}" style="display:inline-block;padding:14px 36px;background:#B91C3C;color:#fff;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none">Complete Evaluation & Claim CME</a>
     </div>
